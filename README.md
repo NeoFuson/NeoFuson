@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./banner.jpg" width="100%" alt="NeoFuson — Digital Identity">
+<img src="./neofuson-banner.jpg" width="100%" alt="NeoFuson — Digital Identity">
 
 <br>
 
